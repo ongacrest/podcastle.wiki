@@ -1,6 +1,6 @@
-* 学術情報
+# 学術情報
 
-* 発表論文一覧
+## 発表論文一覧
 
 - [[Jun Ogata and Masataka Goto: PodCastle: Collaborative Training of Language Models on the Basis of Wisdom of Crowds, Proceedings of the 13th Annual Conference of the International Speech Communication Association (Interspeech 2012), September 2012.|http://staff.aist.go.jp/m.goto/PAPER/INTERSPEECH2012ogata.pdf]] ([[Poster|http://staff.aist.go.jp/m.goto/PAPER/INTERSPEECH2012POSTERogata.pdf]])
 
