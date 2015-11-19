@@ -8,11 +8,11 @@ Since PodCastle is still in the phase of demonstration experiment, it might stil
 
 ## Development Team (Current members)
 -Project Leader
- -	Jun Ogata (AIST) --- Speech recognition/correction, Conception
+ -Jun Ogata (AIST) --- Speech recognition/correction, Conception
 -Project Member
- -	Masataka Goto (AIST) --- Ex-leader, Conception
+ -Masataka Goto (AIST) --- Ex-leader, Conception
 -Ex-member
- -	Youhei Sawada --- Web implementation
+ -Youhei Sawada --- Web implementation
 
 ## Contact
 Please contact us via e-mail at the following address.
