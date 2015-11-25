@@ -1,5 +1,5 @@
 # 学術情報
-
+<div align="center"><a href="http://podcastle.jp/">PodCastle</a> - <a href="https://github.com/ongacrest/podcastle/wiki/FrontPage">Podcastelとは</a> - <a href="https://github.com/ongacrest/podcastle/wiki/Help">使い方</a> - <a href="https://github.com/ongacrest/podcastle/wiki/Registration">コンテンツの登録・削除方法</a> - <a href="https://github.com/ongacrest/podcastle/wiki/Credit">クレジット</a> - <a href="https://github.com/ongacrest/podcastle/wiki/History">開発履歴</a> - <a href="https://github.com/ongacrest/podcastle/wiki/Publications">学術情報</a></div>
 ## 発表論文一覧
 
 - [[Jun Ogata and Masataka Goto: PodCastle: Collaborative Training of Language Models on the Basis of Wisdom of Crowds, Proceedings of the 13th Annual Conference of the International Speech Communication Association (Interspeech 2012), September 2012.|http://staff.aist.go.jp/m.goto/PAPER/INTERSPEECH2012ogata.pdf]] ([[Poster|http://staff.aist.go.jp/m.goto/PAPER/INTERSPEECH2012POSTERogata.pdf]])
