@@ -1,5 +1,6 @@
 # How to use
-
+<div align="center"><a href="http://en.podcastle.jp/">PodCastle</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN">What is Podcastle?</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_Help">How to use</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_Credit">Credit</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_History">History</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_Publications">Publications</a></div>
+<br> 
 
 PodCastle is a spoken document retrieval service that uses automatic speech recognition (ASR) technologies to provide full-text searching of the speech data in podcasts, individual audio or movie files on the web, and the video clips on the video sharing services (YouTube, Nico Nico Douga, and Ustream.tv).
 
