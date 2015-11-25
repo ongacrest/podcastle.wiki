@@ -1,5 +1,6 @@
 # コンテンツの登録・削除方法
-
+<div align="center"><a href="http://podcastle.jp/">PodCastle</a> - <a href="https://github.com/ongacrest/podcastle/wiki/FrontPage">Podcastelとは</a> - <a href="https://github.com/ongacrest/podcastle/wiki/Help">使い方</a> - <a href="https://github.com/ongacrest/podcastle/wiki/Registration">コンテンツの登録・削除方法</a> - <a href="https://github.com/ongacrest/podcastle/wiki/Credit">クレジット</a> - <a href="https://github.com/ongacrest/podcastle/wiki/History">開発履歴</a> - <a href="https://github.com/ongacrest/podcastle/wiki/Publications">学術情報</a></div>
+<br>
 下記の手順で、インターネット上で既に公開されている話し声を中心としたコンテンツ（動画音声データ）を登録できます。
 
 * 登録における注意事項
