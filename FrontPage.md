@@ -1,5 +1,7 @@
 ## PodCastleとは
 
+<div align="center"><a href="http://podcastle.jp/">PodCastel</a> - <a href="https://github.com/ongacrest/podcastel/wiki/FrontPage">Podcastelとは</a> - <a href="https://github.com/ongacrest/podcastel/wiki/Help">使い方</a> - <a href="https://github.com/ongacrest/podcastel/wiki/Registration">コンテンツの登録・削除方法</a> - <a href="https://github.com/ongacrest/podcastel/wiki/Credit">クレジット</a> - <a href="https://github.com/ongacrest/podcastel/wiki/History">開発履歴</a> - <a href="https://github.com/ongacrest/podcastel/wiki/Publications">学術情報</a></div>
+
 PodCastle（ポッドキャッスル）は、インターネット上で公開されている、
 動画共有サービス（ニコニコ動画、YouTube、Ustream）の動画中の発言内容や、
 ポッドキャスト（音声版ブログ）の音声中の発言内容を検索できるサービスです。 
