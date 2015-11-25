@@ -1,5 +1,5 @@
 # 開発履歴
-
+<div align="center"><a href="http://podcastle.jp/">PodCastle</a> - <a href="https://github.com/ongacrest/podcastle/wiki/FrontPage">Podcastelとは</a> - <a href="https://github.com/ongacrest/podcastle/wiki/Help">使い方</a> - <a href="https://github.com/ongacrest/podcastle/wiki/Registration">コンテンツの登録・削除方法</a> - <a href="https://github.com/ongacrest/podcastle/wiki/Credit">クレジット</a> - <a href="https://github.com/ongacrest/podcastle/wiki/History">開発履歴</a> - <a href="https://github.com/ongacrest/podcastle/wiki/Publications">学術情報</a></div>
 ### 2011/10/12
 - ''動画共有サービスに対応した音声全文検索・書き起こしサービス（日本語版および英語版）PodCastleの一般公開による実証実験開始'' （[[産総研プレスリリース|http://www.aist.go.jp/aist_j/press_release/pr2011/pr20111012/pr20111012.html]]）
 
