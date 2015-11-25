@@ -1,5 +1,5 @@
 # What is Podcastle?
-<div align="center"><a href="http://en.podcastle.jp/">PodCastle</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_FrontPage">What is Podcastle?</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_Help">How to use</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_Credit">Credit</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_History">History</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_Publications">Publications</a></div>
+<div align="center"><a href="http://en.podcastle.jp/">PodCastle</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN">What is Podcastle?</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_Help">How to use</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_Credit">Credit</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_History">History</a> - <a href="https://github.com/ongacrest/podcastle/wiki/EN_Publications">Publications</a></div>
 <br> 
 
 PodCastle is a service that enables users to find speech data that 
